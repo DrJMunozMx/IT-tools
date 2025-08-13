@@ -2,6 +2,7 @@
 
 Prueba de mermaid
 ---
+```mermaid
 classDiagram
 classA --|> classB : Inheritance
 classC --* classD : Composition
@@ -11,11 +12,13 @@ classI -- classJ : Link(Solid)
 classK ..> classL : Dependency
 classM ..|> classN : Realization
 classO .. classP : Link(Dashed)
+```
 ----
 
 ---
 title: Animal example
 ---
+```mermaid
 classDiagram
     note "From Duck till Zebra"
     Animal <|-- Duck
@@ -39,3 +42,4 @@ classDiagram
         +bool is_wild
         +run()
     }
+```
